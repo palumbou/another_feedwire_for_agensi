@@ -2,7 +2,7 @@
 
 Turn public RSS feeds, Atom feeds and static web pages into a Telegram bulletin. Review the exact text and destination with your agent before anything is sent.
 
-**Status** · Release candidate for Agensi. This repository contains the product overview, [individual license](LICENSE.md) and [privacy notice](PRIVACY.md). Distribution through Agensi is planned pending approval.
+[Feedwire for Telegram is available on Agensi](https://www.agensi.io/skills/feedwire-for-telegram). Your connected agent loads the latest approved version. This repository contains the product overview, [buyer license notice](LICENSE.md) and [privacy notice](PRIVACY.md).
 
 ## From sources to a post
 
@@ -36,4 +36,6 @@ https://example.org/events
 
 ## Who can use it
 
-The individual buyer can share free updates on personal channels and channels belonging to their own business. The license excludes managing or posting to client channels and selling bulletins or paid access to them. Check that you have permission to publish the source material.
+You can use Feedwire for personal updates or paid work. For example, you can prepare weekly release notes for a client’s Telegram channel or sell a finished digest to subscribers. Check your rights to the source material and your authority to post. Keep each client’s settings and history in a separate private directory.
+
+Recipients can use the finished text without purchasing the skill. If a client wants to run Feedwire in their own agent, they need their own purchase. The [Agensi Terms of Service](https://www.agensi.io/terms) govern access to the skill. Keep its files and your account private.

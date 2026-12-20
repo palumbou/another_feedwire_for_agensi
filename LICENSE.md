@@ -1,28 +1,15 @@
-# Feedwire for Telegram Commercial License
+# Feedwire for Telegram — Agensi buyer license
 
-Version 1.1 · Individual use through Agensi
+Agensi's Terms of Service govern your purchase. This notice summarizes how the standard buyer license applies to Feedwire. It adds no separate conditions.
 
-## Who may use the skill
+## Working with the results
 
-These supplementary terms apply to Feedwire for Telegram when obtained through Agensi. The creator identified on the listing grants the individual buyer a personal, non-exclusive, non-transferable license to use the skill through their authorized agent. A one-time purchase grants a permanent license. If offered as a subscription, access lasts for the paid period. Agensi's terms govern access in both cases.
+You can use Feedwire for yourself, for your business, or to manage Telegram channels for clients. You can sell the finished bulletins or charge for access to them. A client can receive your work without buying the skill.
 
-## Personal and business use
+Confirm that you can publish to the destination and use the source material for your intended purpose. The purchase grants no rights over third-party content.
 
-You may use the skill for your own personal activities and for the internal communications and public updates of your own business. You may prepare, edit and publish bulletins free of charge on channels belonging to you or your business. You may keep your own settings, local delivery records and finished bulletins. The same conditions apply to continued use of those results after your access ends.
+## Access to the skill
 
-## Excluded uses
+Under section 8.2, your one-time purchase gives you permanent access through your own agent. The license is personal and cannot be transferred. Anyone who wants to run Feedwire independently, including a client, needs their own purchase.
 
-- You may not use this skill to manage or publish to a client's channel, including when you have administrative access or provide the service free of charge.
-- You may not sell the bulletins produced with this skill or charge for access to them, individually or by subscription.
-
-You remain responsible for your authority to publish on each channel and for the rights needed to use source material. This license grants no rights in third-party content and does not limit rights you already hold independently of this license.
-
-## Access and sharing
-
-Only the individual buyer may operate the skill under this purchase. Each additional operator needs separate authorized access. You may not share your account or provide others with direct or automated access to the skill.
-
-Use the skill through the temporary execution process authorized by Agensi. Except as required for that process or permitted by mandatory law, you may not retain, copy, export, share, redistribute, resell or sublicense the skill or its components, including its instructions, scripts and templates.
-
-## Scope
-
-These permissions apply only to rights the creator can grant. The separate public Feedwire library has its own license. Agensi's terms govern purchase, delivery, access, updates and refunds. If these terms conflict with Agensi's terms, Agensi's terms prevail. Mandatory legal rights remain unaffected.
+Agensi delivers the skill to your agent for each session. The agent runs each script unchanged in a temporary file and removes it after use. This execution process gives you no right to copy, save, export, redistribute, resell, sublicense or share the skill or any of its contents. Your own settings, delivery history and finished bulletins are separate from the skill files.

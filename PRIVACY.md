@@ -1,6 +1,6 @@
 # How Feedwire for Telegram handles data
 
-[Product overview](README.md) · [Individual license](LICENSE.md)
+[Product overview](README.md) · [Agensi buyer license notice](LICENSE.md)
 
 Feedwire runs in the environment you choose for your agent. Its scripts have no creator-operated backend or analytics service. Your agent and its host can see the data they process. Check their retention settings before using a shared or hosted environment.
 
@@ -16,7 +16,7 @@ Supply the bot token privately to the sending process only. Keep it out of promp
 
 ## Local records
 
-Use a dedicated private folder outside shared storage and version control.
+Use a dedicated private folder outside shared storage and version control. If you manage several clients’ channels, keep their folders separate and share only the finished bulletins.
 
 - `sources.json` holds your sources, filters and optional destination.
 - `preview.json` holds the proposed messages and destination. Each preview replaces the previous one. A send moves the approved preview to `last-send.json`, replacing the previous batch.
